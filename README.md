@@ -1,9 +1,9 @@
 
 # Super Robot Taisen Alpha — English Translation
 
-[![Version](https://img.shields.io/badge/version-v1.01-blue)](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/releases/tag/v1.01)
+[![Version](https://img.shields.io/badge/version-v1.02-blue)](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/releases/tag/v1.02)
 [![Platform: PSX](https://img.shields.io/badge/platform-PSX-555555?logo=playstation&logoColor=white)](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver)
-[![Patch Downloads](https://img.shields.io/github/downloads/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/v1.01/SRWAlpha_EN_v1.01.xdelta?label=patch%20downloads)](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/releases/tag/v1.01)
+[![Patch Downloads](https://img.shields.io/github/downloads/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/v1.02/SRWAlpha_EN_v1.02.xdelta?label=patch%20downloads)](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/releases/tag/v1.02)
 ![Translation](https://img.shields.io/badge/translation-inserted-brightgreen)
 ![VWF Font](https://img.shields.io/badge/font-variable--width%20(VWF)-purple)
 ![Glossary](https://img.shields.io/badge/glossary-1%2C739%20terms-blue)
@@ -14,7 +14,7 @@ English fan translation of **Super Robot Taisen Alpha** for the original PlaySta
 
 A complete, playable English release featuring translated dialogue, menus, battle quotes, and graphical text.
 
-**Current release:** [v1.01](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/releases/tag/v1.01)
+**Current release:** [v1.02](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/releases/tag/v1.02)
 
 
 
@@ -22,7 +22,7 @@ A complete, playable English release featuring translated dialogue, menus, battl
 <img src="screenshots/cover.jpeg" width="480" alt="cover" title="cover">
 </p>
 
-**Latest release: [v1.01](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/releases/tag/v1.01)** — fan translation of *Super Robot Taisen Alpha* (PlayStation, 2000) into English.
+**Latest release: [v1.02](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/releases/tag/v1.02)** — fan translation of *Super Robot Taisen Alpha* (PlayStation, 2000) into English.
 
 The first complete, playable English build of **Super Robot Taisen Alpha** (PlayStation, 2000) — the crossover that brought Mazinger, Getter Robo, Gundam (UC and AU), Evangelion, Macross, Dancougar, Dunbine, L-Gaim, Gunbuster, Brain Powerd, the Masou Kishin and the Banpresto originals together for the first time on PSX.
 
@@ -38,7 +38,16 @@ Grab your original Japanese ISO, check the README.md for the quick xdelta patchi
 
 <a href="https://www.buymeacoffee.com/Srwa_en" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
-## What's new in v1.01
+## What's new in v1.02
+
+- The script fixes announced for v1.01 were **missing from that patch**. They are really in now: *Tutti* is **Tyutti**, *Lord Fail* is **Lord Feilord**, *Yanlon* is **Yang-Long**, and Koji's line about Masaki reads *"Has that guy Masaki regained consciousness!?"* ([#10](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/issues/10)).
+- Same for the Amuro/Sleggar exchange: *Lieutenant Sleggar* / *"You can drop the formalities."* ([#11](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/issues/11)).
+- The GP01-Fb is **Full Burnern** again, its official name; v1.01 had wrongly changed it to *Full Vernian* ([#18](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/issues/18)).
+- Fixed a leftover *Huma Human Instrumentality Project* in map dialogue.
+
+Apply the patch to the original Japanese image, not on top of an already patched one. Saves (memory card) from earlier versions should load fine.
+
+### v1.01
 
 Fixes from player reports:
 - Stage 11 prologue and nearby scenes: *Tutti* is now **Tyutti**, *Lord Fail* is **Lord Feilord**, *Yanlon* is **Yang-Long**, and Koji's line about Masaki reads *"Has that guy Masaki regained consciousness!?"* ([#10](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/issues/10)).
@@ -115,17 +124,17 @@ You need your own dump of the original Japanese disc. **The patch only works on 
 | MD5 | `8cc4b3af159d26d11cad46b136a5c833` |
 | SHA-1 | `cfce3c7a76f64269387fbb7b77e3bcfe41b723c6` |
 
-1. Download `SRWAlpha_EN_v1.01.xdelta` and `Super.Robot.Taisen.Alpha.English.v1.01.cue` from the [Releases page](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/releases/tag/v1.01).
+1. Download `SRWAlpha_EN_v1.02.xdelta` and `Super.Robot.Taisen.Alpha.English.v1.02.cue` from the [Releases page](https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/releases/tag/v1.02).
 2. Apply the patch to the Japanese `.bin`:
    - **Windows / macOS / Linux (GUI):** [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or the [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) web page.
    - **Command line:**
      ```
-     xdelta3 -d -s "Super Robot Taisen Alpha (Japan) (v1.0).bin" SRWAlpha_EN_v1.01.xdelta "Super Robot Taisen Alpha (English v1.01).bin"
+     xdelta3 -d -s "Super Robot Taisen Alpha (Japan) (v1.0).bin" SRWAlpha_EN_v1.02.xdelta "Super Robot Taisen Alpha (English v1.02).bin"
      ```
-3. Name the patched file `Super Robot Taisen Alpha (English v1.01).bin` (that is the name the `.cue` points to) and keep both in the same folder. You can rename the `.cue` freely; if you rename the `.bin`, edit the `FILE` line of the `.cue` to match.
+3. Name the patched file `Super Robot Taisen Alpha (English v1.02).bin` (that is the name the `.cue` points to) and keep both in the same folder. You can rename the `.cue` freely; if you rename the `.bin`, edit the `FILE` line of the `.cue` to match.
 4. Load the `.cue` in your emulator. Tested with **PCSX-Redux**, **DuckStation** and **RetroArch**. Real hardware / ODE has not been tested yet.
 
-`SHA1SUMS` lists the expected hashes. Patched image: SHA-1 `e7ec5e26b84993d3305695587c2a7eff63884463`, MD5 `365a82fa5ef24b1cc1d7041a1e68df44` (646,442,496 bytes).
+`SHA1SUMS` lists the expected hashes. Patched image: SHA-1 `88590f0e531aaed3e8a9a87d26368d54fa9866ea`, MD5 `cf0556d7030175149e9b681045ce6445` (646,442,496 bytes).
 
 > **Memory cards:** saves from the Japanese version load fine, but the protagonist's and partner's names are stored on the card, so they will appear in kana. Start a new game for the English names.
 
