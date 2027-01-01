@@ -411,6 +411,8 @@ S2機関 || S2 Engine || S2 Eng ||
 最大ENを+150します｡ || Max EN +150. || ||
 運動性を+30します｡ || Mobility +30. || ||
 装甲を+400します｡ || Armor +400. || ||
+装甲+400 || Armor+400 || ||
+限界反応+30 || Limit+30 || ||
 限界反応を+30します｡ || Limit +30. || ||
 移動力を+1します｡ || Move +1. || ||
 地形適応[空]をAにします｡ || Sets Air terrain rank to A. || Air terrain rank to A. ||
@@ -553,7 +555,7 @@ Iﾌｨｰﾙﾄﾞ発生装置 || I-Field Generator || I-Field Gen. ||
 復活 || Revive || ||
 脱力 || Daunt || ||
 戦慄 || Dread || ||
-自爆 || Self-Destruct || S.Dest ||
+自爆 || Self-Dest. || ||
 偵察 || Scan || ||
 激励 || Rouse || ||
 大激励 || Rally || ||

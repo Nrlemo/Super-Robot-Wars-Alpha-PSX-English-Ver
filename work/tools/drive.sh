@@ -15,6 +15,13 @@ cd "$SRW_WORK/emu/pcsx-redux"
 if [[ " $* " == *" FRESH_CARD=1 "* ]]; then cp "$SRW_WORK/emu/states/blank.mcd" memcard1.mcd; fi
 # CARD=<archivo.mcd> → usar esa memory card (copia; el original no se toca)
 for a in "$@"; do [[ "$a" == CARD=* ]] && cp "$(realpath "$SRW_WORK/${a#CARD=}" 2>/dev/null || realpath "${a#CARD=}")" memcard1.mcd; done
+# la BIOS queda persistida en pcsx.json con ruta absoluta: fijarla en cada corrida (el proyecto puede haberse movido)
+"$SRW_PY" - "$SRW_BIOS" <<'PY'
+import json, sys
+d = json.load(open('pcsx.json'))
+d['emulator']['Bios'] = sys.argv[1]
+json.dump(d, open('pcsx.json', 'w'), indent=2)
+PY
 # shellcheck disable=SC2086
 emu_exec "$SRW_WORK/emu/pcsx-redux" "${TIMEOUT:-900}" SHOT_DIR="$OUT" "$@" -- \
   "$SRW_TOOLS/bin/PCSX-Redux-HEAD-x86_64.AppImage" -portable ${EMU_FLAGS:-} -iso "$CUE" -run -stdout -lua_stdout \

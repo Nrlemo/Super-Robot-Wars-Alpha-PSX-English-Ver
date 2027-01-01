@@ -141,6 +141,7 @@ work/tools/src/auditoria_comprimidos.py
 work/tools/src/build_all.py
 work/tools/src/build_iso.py
 work/tools/src/bxclist.py
+work/tools/src/check_lotes.py
 work/tools/src/check_text.py
 work/tools/src/cobertura_barrido.py
 work/tools/src/copyright_patch.py
@@ -152,6 +153,7 @@ work/tools/src/diff_files.py
 work/tools/src/end_credits.py
 work/tools/src/entry_patch.py
 work/tools/src/find_addr_refs.py
+work/tools/src/fix_issue16.py
 work/tools/src/font_build.py
 work/tools/src/font_margen.py
 work/tools/src/gemini_queue.py
@@ -164,6 +166,7 @@ work/tools/src/isofs.py
 work/tools/src/kief_labels.py
 work/tools/src/kit.py
 work/tools/src/layout_patch.py
+work/tools/src/logo_en.py
 work/tools/src/lote.py
 work/tools/src/lzpack.py
 work/tools/src/mapa_lugares.py
