@@ -613,6 +613,10 @@ def stage_validate(ctx: Ctx) -> Result:
     if stale:
         problems.append(f'{len(stale)} filas de menus_en.jsonl no coinciden con menus_map.txt: correr '
                         f'tools/src/menus_draft.py (p. ej. {stale[0][0]["jp"]!r}: {stale[0][1]})')
+    import check_lotes   # un arreglo hecho solo en traduccion/lotes no llega a la ISO (pasó en v1.01)
+    sueltas = check_lotes.diferencias()
+    if sueltas:
+        problems.append(f'{len(sueltas)} filas de traduccion/lotes no coinciden con work/dump: correr tools/src/check_lotes.py')
     data = {'errores': sev['error'], 'avisos': sev['warn'], 'menus_desactualizados': len(stale),
             'traducido': {fmt: {'filas': t, 'en_ingles': d} for fmt, (t, d) in counts.items()}}
     summary = (f"{sev['error']} errores · {sev['warn']} avisos · con inglés: "

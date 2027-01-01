@@ -5061,8 +5061,8 @@
 {"script": 34, "inst": 18, "en": "Fraw: He's cooperating with Karaba, the AEUG's support\norganization."}
 {"script": 34, "inst": 20, "en": "Bright: I see... Then we may meet him before long."}
 {"script": 34, "inst": 22, "en": "Sleggar: Anyway... been well, Newtype?"}
-{"script": 34, "inst": 24, "en": "Amuro: That way of talking... you haven't changed, Sleggar."}
-{"script": 34, "inst": 25, "en": "Sleggar: You outrank me now. No need for the \"Mr.\""}
+{"script": 34, "inst": 24, "en": "Amuro: That way of talking... you haven't changed,\nLieutenant Sleggar."}
+{"script": 34, "inst": 25, "en": "Sleggar: You outrank me now. You can drop the formalities."}
 {"script": 34, "inst": 27, "en": "Amuro: I couldn't... I can't just call you by your name like that."}
 {"script": 34, "inst": 28, "en": "Sleggar: That so? Anyway, it's good to see a familiar\nface. Right, Captain Bright?"}
 {"script": 34, "inst": 30, "en": "Bright: Yes..."}
@@ -5171,7 +5171,7 @@
 {"script": 35, "inst": 23, "en": "Shiro: Masaki! Hey, Masaki!"}
 {"script": 35, "inst": 24, "en": "Kuro: Masaki, wake up!"}
 {"script": 35, "inst": 26, "en": "Masaki: Mm... Ugh..."}
-{"script": 35, "inst": 27, "en": "Masaki: Wendy... Tutti... I'll... definitely get him, Shu..."}
+{"script": 35, "inst": 27, "en": "Masaki: Wendy... Tyutti... I'll... definitely get him,\nShu..."}
 {"script": 35, "inst": 28, "en": "Kuro: ...Masaki..."}
 {"script": 35, "inst": 30, "en": "Shiro: Get a grip, Masaki!"}
 {"script": 35, "inst": 32, "en": "Masaki: ...Kuro, Shiro... What happened to me?"}
@@ -5179,9 +5179,9 @@
 {"script": 35, "inst": 36, "en": "Masaki: ...Right, now that you mention it, the prana\nconverter was broken..."}
 {"script": 35, "inst": 37, "en": "Shiro: How's your body, nya?"}
 {"script": 35, "inst": 38, "en": "Masaki: I'm okay, somehow. More importantly, let's find\nShu. That's why we came to the surface."}
-{"script": 35, "inst": 40, "en": "Kuro: Lady Monica and Lord Fail, who went missing...\nI wonder if they're all right, nya..."}
+{"script": 35, "inst": 40, "en": "Kuro: Lady Monica and Lord Feilord, who went missing...\nI wonder if they're all right, nya..."}
 {"script": 35, "inst": 41, "en": "Masaki: (.........)"}
-{"script": 35, "inst": 42, "en": "Masaki: ...No use us worrying about that. Let's leave\nLa Gias to Yanlon and the others..."}
+{"script": 35, "inst": 42, "en": "Masaki: ...No use us worrying about that. Let's leave\nLa Gias to Yang-Long and the others..."}
 {"script": 35, "inst": 44, "en": "Shiro: Oh, somebody's coming, nya!"}
 {"script": 35, "inst": 45, "en": "Masaki: ...Keep quiet, you two. Cats on the surface\ndon't talk, so you'd only freak people out."}
 {"script": 35, "inst": 47, "en": "Kuro: Okay, nya."}
@@ -5204,7 +5204,7 @@
 {"script": 35, "inst": 77, "en": "Bright: W-wait! Where are you going!?"}
 {"script": 35, "inst": 84, "en": "Saegusa: Captain Bright! The Cybuster is powering up\ninside the hangar!!"}
 {"script": 35, "inst": 86, "en": "Bright: Damn... He's quick."}
-{"script": 35, "inst": 88, "en": "Koji: Did that Masaki guy come to?"}
+{"script": 35, "inst": 88, "en": "Koji: Has that guy Masaki\nregained consciousness!?"}
 {"script": 35, "inst": 89, "en": "Bright: He's trying to leave the Argama right now!"}
 {"script": 35, "inst": 91, "en": "Torres: The Cybuster is demanding we open the hangar hatch!"}
 {"script": 35, "inst": 93, "en": "Hyoma: What's with that guy!? Where does he think he's going!?"}
@@ -6253,7 +6253,7 @@
 {"script": 43, "inst": 23, "en": "Shiro: Masaki! Hey, Masaki!"}
 {"script": 43, "inst": 24, "en": "Kuro: Masaki, wake up!"}
 {"script": 43, "inst": 26, "en": "Masaki: Mm... Ugh..."}
-{"script": 43, "inst": 27, "en": "Masaki: Wendy... Tutti... I'll... definitely get him, Shu..."}
+{"script": 43, "inst": 27, "en": "Masaki: Wendy... Tyutti... I'll... definitely get him,\nShu..."}
 {"script": 43, "inst": 28, "en": "Kuro: ...Masaki..."}
 {"script": 43, "inst": 30, "en": "Shiro: Get a grip, Masaki!"}
 {"script": 43, "inst": 32, "en": "Masaki: ...Kuro, Shiro... What happened to me?"}
@@ -6261,9 +6261,9 @@
 {"script": 43, "inst": 36, "en": "Masaki: ...Right, now that you mention it, the prana\nconverter was broken..."}
 {"script": 43, "inst": 37, "en": "Shiro: How's your body, nya?"}
 {"script": 43, "inst": 38, "en": "Masaki: I'm okay, somehow. More importantly, let's find\nShu. That's why we came to the surface."}
-{"script": 43, "inst": 40, "en": "Kuro: Lady Monica and Lord Fail, who went missing...\nI wonder if they're all right, nya..."}
+{"script": 43, "inst": 40, "en": "Kuro: Lady Monica and Lord Feilord, who went missing...\nI wonder if they're all right, nya..."}
 {"script": 43, "inst": 41, "en": "Masaki: (.........)"}
-{"script": 43, "inst": 42, "en": "Masaki: ...No use us worrying about that. Let's leave\nLa Gias to Yanlon and the others..."}
+{"script": 43, "inst": 42, "en": "Masaki: ...No use us worrying about that. Let's leave\nLa Gias to Yang-Long and the others..."}
 {"script": 43, "inst": 44, "en": "Shiro: Oh, somebody's coming, nya!"}
 {"script": 43, "inst": 45, "en": "Masaki: ...Keep quiet, you two. Cats on the surface\ndon't talk, so you'd only freak people out."}
 {"script": 43, "inst": 47, "en": "Kuro: Okay, nya."}
@@ -6286,7 +6286,7 @@
 {"script": 43, "inst": 79, "en": "Bright: W-wait! Where are you going!?"}
 {"script": 43, "inst": 85, "en": "Saegusa: Captain Bright! The Cybuster is powering up\ninside the hangar!!"}
 {"script": 43, "inst": 87, "en": "Bright: Damn... He's quick."}
-{"script": 43, "inst": 89, "en": "Koji: Did that Masaki guy come to?"}
+{"script": 43, "inst": 89, "en": "Koji: Has that guy Masaki\nregained consciousness!?"}
 {"script": 43, "inst": 90, "en": "Bright: He's trying to leave the Argama right now!"}
 {"script": 43, "inst": 92, "en": "Torres: The Cybuster is demanding we open the hangar hatch!"}
 {"script": 43, "inst": 94, "en": "Hyoma: What's with that guy!? Where does he think he's going!?"}
@@ -7348,8 +7348,8 @@
 {"script": 48, "inst": 112, "en": "Kamille: Mobile suits... You mean that small Gundam\ncalled the Victory?"}
 {"script": 48, "inst": 113, "en": "Hayato: Right. They're also involved in the Z Project,\nwhose plan you submitted."}
 {"script": 48, "inst": 115, "en": "Sleggar: Hey! Been well, Newtype?"}
-{"script": 48, "inst": 117, "en": "Amuro: That way of talking... you haven't changed, Sleggar."}
-{"script": 48, "inst": 118, "en": "Sleggar: You outrank me now. No need for the \"Mr.\""}
+{"script": 48, "inst": 117, "en": "Amuro: That way of talking... you haven't changed,\nLieutenant Sleggar."}
+{"script": 48, "inst": 118, "en": "Sleggar: You outrank me now. You can drop the formalities."}
 {"script": 48, "inst": 119, "en": "Amuro: I couldn't... I can't just call you by your name like that."}
 {"script": 48, "inst": 120, "en": "Sleggar: That so? Anyway, it's good to see a familiar\nface. Right, Captain Bright?"}
 {"script": 48, "inst": 122, "en": "Bright: Yes."}
@@ -10419,7 +10419,7 @@
 {"script": 63, "inst": 147, "en": "Ryoma: Understood. Glad to have you, Benkei."}
 {"script": 63, "inst": 149, "en": "Musashi: (.........)"}
 {"script": 63, "inst": 151, "en": "Saotome: What's wrong, Musashi?"}
-{"script": 63, "inst": 153, "en": "Benkei: I'm counting on you, Senpai Musashi! I studied your\nMt. Daisetsu Oroshi technique from the data! Please train me\nnext time!"}
+{"script": 63, "inst": 153, "en": "Benkei: I'm counting on you, Senpai Musashi! I studied your\nDaisetsuzan Oroshi technique from the data! Please train me\nnext time!"}
 {"script": 63, "inst": 155, "en": "Musashi: How can I just teach you a secret move I\ndeveloped myself!"}
 {"script": 63, "inst": 157, "en": "Saotome: Musashi!!"}
 {"script": 63, "inst": 159, "en": "Ryoma: Why are you angry, Musashi?"}
@@ -10669,7 +10669,7 @@
 {"script": 64, "inst": 180, "en": "Sayaka: If you like, I can even plan an overnight tour of the\nPhoton Power Laboratory and the\nNew Saotome Research Institute for you."}
 {"script": 64, "inst": 182, "en": "Ryusei: R-really!? Then I'll get ready right away."}
 {"script": 64, "inst": 187, "en": "Ryoma: Then, Doctor. We'll rejoin the Londo Bell unit."}
-{"script": 64, "inst": 189, "en": "Benkei: Please tell Senpai Musashi I'm asking him to train me in\nMt. Daisetsu Oroshi next time."}
+{"script": 64, "inst": 189, "en": "Benkei: Please tell Senpai Musashi I'm asking him to train me in\nDaisetsuzan Oroshi next time."}
 {"script": 64, "inst": 191, "en": "Saotome: Good."}
 {"script": 64, "inst": 193, "en": "Jack: Me and Mary will join the Londo Bell unit too."}
 {"script": 64, "inst": 195, "en": "Hayato: Doctor... please be careful."}
@@ -14559,7 +14559,7 @@
 {"script": 91, "inst": 89, "en": "Nyung: I hear there were children aboard the old White Base too.\nPerhaps it's the fate of those who act with a Gundam."}
 {"script": 91, "inst": 90, "en": "Gomez: Is that how it works?"}
 {"script": 91, "inst": 92, "en": "Burning: By the way, Captain Gomez, where will we receive\nthe AEUG's new machines?"}
-{"script": 91, "inst": 93, "en": "Gomez: The floating dock ship, Rabian Rose. It's currently\nmoving near the L4 region."}
+{"script": 91, "inst": 93, "en": "Gomez: The floating dock ship, La Vie en Rose. It's currently\nmoving near the L4 region."}
 {"script": 91, "inst": 95, "en": "Romero: Hey, Captain Gomez. You have a visitor."}
 {"script": 91, "inst": 96, "en": "Gomez: A visitor? I haven't heard anything about that."}
 {"script": 91, "inst": 98, "en": "Garrison: It's been a while, Captain Roberto Gomez."}
@@ -14615,7 +14615,7 @@
 {"script": 91, "inst": 180, "en": "Gomez: Good. Then everyone stand by at Condition Two\nuntil departure. That's all, dismissed!"}
 {"script": 91, "inst": 182, "en": "Nina: Ensign Uraki, do you have a moment?"}
 {"script": 91, "inst": 184, "en": "Kou: Yes."}
-{"script": 91, "inst": 185, "en": "Nina: Before we Re-Equip Gundam Unit 1 into the Full Vernian for\nspace combat, I'd like to compile the machine data."}
+{"script": 91, "inst": 185, "en": "Nina: Before we Re-Equip Gundam Unit 1 into the Full Burnern for\nspace combat, I'd like to compile the machine data."}
 {"script": 91, "inst": 187, "en": "Monsha: Miss Nina, in that case I'll help you."}
 {"script": 91, "inst": 188, "en": "Nina: No, thank you. I'm asking Ensign Uraki."}
 {"script": 91, "inst": 189, "en": "Monsha: Don't be so cold..."}
@@ -15035,7 +15035,7 @@
 {"script": 91, "inst": 762, "en": "Four: ...It's calling me..."}
 {"script": 91, "inst": 763, "en": "Four: That... black machine... is calling me... ah..."}
 {"script": 92, "inst": 11, "en": "Gomez: Whew... we managed to escape the atmosphere safely."}
-{"script": 92, "inst": 13, "en": "Nyung: If only nothing happens until we reach the Rabian Rose..."}
+{"script": 92, "inst": 13, "en": "Nyung: If only nothing happens until we reach La Vie en Rose..."}
 {"script": 92, "inst": 15, "en": "Oliver: Those who came from Londo Bell are really\nsomething. Without them, by now..."}
 {"script": 92, "inst": 17, "en": "Monsha: Well, our combat experience can't compare with yours."}
 {"script": 92, "inst": 19, "en": "Junko: Oh... you're saying that right in front of us, the\nShrike Team?"}
@@ -15332,7 +15332,7 @@
 {"script": 93, "inst": 329, "en": "$n: Right. Captain Burning said he'd explain the space\nsimulated combat, you know..."}
 {"script": 93, "inst": 330, "en": "$n: Right. Captain Burning said he'd explain the space\nsimulated combat, I think."}
 {"script": 93, "inst": 336, "en": "Oliver: ...Many among this group have never fought in a\nzero-gravity space."}
-{"script": 93, "inst": 337, "en": "Oliver: Before we reach the Rabian Rose, we'll conduct\ncombat training in simulated combat form."}
+{"script": 93, "inst": 337, "en": "Oliver: Before we reach the La Vie en Rose, we'll conduct\ncombat training in simulated combat form."}
 {"script": 93, "inst": 339, "en": "Burning: Oliver and I will command overall. The Shrike Team and\nMonsha, please coach the beginners."}
 {"script": 93, "inst": 341, "en": "Junko: Understood."}
 {"script": 93, "inst": 343, "en": "Monsha: My coaching is strict. You rookies had better\nbrace yourselves."}
@@ -15349,7 +15349,7 @@
 {"script": 93, "inst": 362, "en": "Keith: I-I'm jealous..."}
 {"script": 93, "inst": 364, "en": "Monsha: Huh? Did you say something, Keith!?"}
 {"script": 93, "inst": 366, "en": "Keith: N-no! Nothing!!"}
-{"script": 93, "inst": 368, "en": "Burning: Also, Ensign Uraki. Use of Gundam Unit 1 is\nforbidden until we reach the Rabian Rose."}
+{"script": 93, "inst": 368, "en": "Burning: Also, Ensign Uraki. Use of Gundam Unit 1 is\nforbidden until we reach the La Vie en Rose."}
 {"script": 93, "inst": 370, "en": "Kou: W-what!? Why, Captain!?"}
 {"script": 93, "inst": 371, "en": "Burning: The current Gundam Prototype Unit 1 is a\nground-combat spec. Miss Nina told me its performance\ndrops in space."}
 {"script": 93, "inst": 373, "en": "Kou: (Depending on its adjustment, Gundam Unit 1 should\nbe able to fight in space too...)"}
@@ -15359,7 +15359,7 @@
 {"script": 93, "inst": 384, "en": "Nina: Ensign Uraki. What are you doing, skipping training?"}
 {"script": 93, "inst": 385, "en": "Kou: I'm adjusting Gundam Unit 1's balancer for space."}
 {"script": 93, "inst": 386, "en": "Nina: There's no point doing that on a ground-combat spec\nGundam Unit 1, is there?"}
-{"script": 93, "inst": 387, "en": "Kou: No. Before we Re-Equip it into the Full Vernian at the Rabian\nRose, I'll take this one out into space."}
+{"script": 93, "inst": 387, "en": "Kou: No. Before we Re-Equip it into the Full Burnern at the La Vie\nen Rose, I'll take this one out into space."}
 {"script": 93, "inst": 388, "en": "Nina: You're impatient. But Kou... in space, the current\nGundam Unit 1 is worse than a GM, you know?"}
 {"script": 93, "inst": 390, "en": "Kou: Even if the machine is worse than a GM, I want to\nfight with this one."}
 {"script": 93, "inst": 392, "en": "Kou: I'll try simulation pattern 1."}
@@ -15381,7 +15381,7 @@
 {"script": 93, "inst": 416, "en": "Monsha: Uraki. What are you doing, skipping training? That\nmachine is forbidden to sortie, isn't it!?"}
 {"script": 93, "inst": 418, "en": "Kou: But..."}
 {"script": 93, "inst": 419, "en": "Monsha: No buts, no strikes! It was just decided that it's off\nlimits until it becomes that Full-something, wasn't it?"}
-{"script": 93, "inst": 420, "en": "Kou: Lieutenant Monsha, the official name is RX-78GP01Fb\nGundam Prototype Unit 1 Full Vernian."}
+{"script": 93, "inst": 420, "en": "Kou: Lieutenant Monsha, the official name is RX-78GP01Fb\nGundam Prototype Unit 1 Full Burnern."}
 {"script": 93, "inst": 421, "en": "Monsha: Don't talk back, you who skip training! You've\nnever even been in space, so what do you think you can\ndo with the current Unit 1!?"}
 {"script": 93, "inst": 423, "en": "Kou: W-well, that's..."}
 {"script": 93, "inst": 424, "en": "Monsha: Before you talk about the machine, you need to get\ninto space and get a feel for it first!!"}
@@ -15519,12 +15519,12 @@
 {"script": 93, "inst": 643, "en": "Monsha: All right, let's go."}
 {"script": 94, "inst": 11, "en": "Burning: Uraki... you understand, don't you?"}
 {"script": 94, "inst": 13, "en": "Kou: Yes... I'm prepared for any punishment."}
-{"script": 94, "inst": 15, "en": "Nina: Please wait, Captain Burning. Ensign Uraki is\nneeded as the test pilot for the Full Vernian."}
+{"script": 94, "inst": 15, "en": "Nina: Please wait, Captain Burning. Ensign Uraki is\nneeded as the test pilot for the Full Burnern."}
 {"script": 94, "inst": 16, "en": "Nina: Without him, the Re-Equip and activation tests\nwould take more time than necessary."}
 {"script": 94, "inst": 18, "en": "Kou: (Nina...)"}
 {"script": 94, "inst": 20, "en": "Burning: (.........)"}
 {"script": 94, "inst": 22, "en": "Gomez: Say, Captain Burning. If Ensign Uraki hadn't sortied, this\nship might have been sunk by that Gelgoog earlier..."}
-{"script": 94, "inst": 23, "en": "Gomez: Besides, we need to hurry the Full Vernian's adjustment\nwork too. Wouldn't it be better to let it slide this time?"}
+{"script": 94, "inst": 23, "en": "Gomez: Besides, we need to hurry the Full Burnern's adjustment\nwork too. Wouldn't it be better to let it slide this time?"}
 {"script": 94, "inst": 24, "en": "Burning: But then military discipline..."}
 {"script": 94, "inst": 25, "en": "Gomez: Don't be so stiff. The League Militaire isn't a\nformal military."}
 {"script": 94, "inst": 26, "en": "Burning: (.........)"}
@@ -15559,7 +15559,7 @@
 {"script": 94, "inst": 87, "en": "Kamille: The RX-78's? Then that Core Fighter belongs to the\nZZ Gundam."}
 {"script": 94, "inst": 88, "en": "Roux: As sharp as expected. Exactly."}
 {"script": 94, "inst": 90, "en": "Fa: But is it just the Core Fighter?"}
-{"script": 94, "inst": 91, "en": "Roux: The ZZ Gundam is currently undergoing final\nadjustments on the Rabian Rose."}
+{"script": 94, "inst": 91, "en": "Roux: The ZZ Gundam is currently undergoing final\nadjustments on the La Vie en Rose."}
 {"script": 94, "inst": 92, "en": "Roux: I came all the way here partly to test the Double\nZeta's Core Fighter."}
 {"script": 94, "inst": 93, "en": "Roux: Though I never imagined I'd end up fighting in it..."}
 {"script": 94, "inst": 95, "en": "Peggy: Everyone, up to the bridge! Zeon is apparently\nabout to give some speech!"}
@@ -15602,7 +15602,7 @@
 {"script": 94, "inst": 167, "en": "Nina: That's right, Kou. Gundam Unit 2 is a problem for\neveryone, not just you..."}
 {"script": 94, "inst": 168, "en": "Nina: Don't ever pull a reckless stunt like that again."}
 {"script": 94, "inst": 170, "en": "Kou: ...Yeah."}
-{"script": 94, "inst": 172, "en": "Gomez: All right, this ship now heads for the Rabian Rose\nto receive the new mobile suits!"}
+{"script": 94, "inst": 172, "en": "Gomez: All right, this ship now heads for the La Vie en Rose\nto receive the new mobile suits!"}
 {"script": 95, "inst": 11, "en": "Nina: We'll reach La Vie en Rose soon. As soon as we arrive, I'll\nre-equip Gundam Unit 1 into the Full Burnern."}
 {"script": 95, "inst": 13, "en": "Kou: ...Yeah..."}
 {"script": 95, "inst": 14, "en": "Nina: ...What's wrong? You look gloomy..."}
@@ -16512,7 +16512,7 @@
 {"script": 102, "inst": 63, "en": "Sho: But this time, we got pulled out to the surface along with\neverything."}
 {"script": 102, "inst": 64, "en": "Sho: If Drake finds out Aura Battlers can fight surface weapons\nas equals or better..."}
 {"script": 102, "inst": 66, "en": "Neal: Yes. He may try to meddle in the surface world... no, even\nto conquer it..."}
-{"script": 102, "inst": 71, "en": "Ingram: Rydeath, how is the R-2 running?"}
+{"script": 102, "inst": 71, "en": "Ingram: Raidiese, how is the R-2 running?"}
 {"script": 102, "inst": 73, "en": "Rai: I'm operating the R-2 with the Tronium Engine's output\nlowered to 10%."}
 {"script": 102, "inst": 74, "en": "Rai: Even in that state, there's no problem with normal combat."}
 {"script": 102, "inst": 75, "en": "Ingram: Making up for the reduced output with skill?"}
@@ -17334,8 +17334,8 @@
 {"script": 108, "inst": 31, "en": "Aya: ! Major Ingram..."}
 {"script": 108, "inst": 33, "en": "Ingram: Let's hear your report."}
 {"script": 108, "inst": 38, "en": "Ingram: I see... So they did come here after all."}
-{"script": 108, "inst": 40, "en": "Rai: Why would Lieutenant Irmgult do something like that...?"}
-{"script": 108, "inst": 41, "en": "Ingram: We've received word that Lieutenant Irmgult Kazahara\nstole a new Huckebein Series unit and deserted the military."}
+{"script": 108, "inst": 40, "en": "Rai: Why would Lieutenant Irmgard do something like that...?"}
+{"script": 108, "inst": 41, "en": "Ingram: We've received word that Lieutenant Irmgard Kazahara\nstole a new Huckebein Series unit and deserted the military."}
 {"script": 108, "inst": 43, "en": "Rai: !"}
 {"script": 108, "inst": 47, "en": "Ryusei: ...If I remember right, that guy was a member of the PTX\nTeam, the SRX Team's predecessor that you led, right,\nInstructor?"}
 {"script": 108, "inst": 49, "en": "Ingram: That's right. He was once my subordinate."}
@@ -17697,8 +17697,8 @@
 {"script": 110, "inst": 31, "en": "Aya: ! Major Ingram..."}
 {"script": 110, "inst": 33, "en": "Ingram: Let's hear your report."}
 {"script": 110, "inst": 38, "en": "Ingram: I see... So they did come here after all."}
-{"script": 110, "inst": 40, "en": "Rai: Why would Lieutenant Irmgult do something like that...?"}
-{"script": 110, "inst": 41, "en": "Ingram: We've received word that Lieutenant Irmgult Kazahara\nstole a new Grungust Series unit and deserted the military."}
+{"script": 110, "inst": 40, "en": "Rai: Why would Lieutenant Irmgard do something like that...?"}
+{"script": 110, "inst": 41, "en": "Ingram: We've received word that Lieutenant Irmgard Kazahara\nstole a new Grungust Series unit and deserted the military."}
 {"script": 110, "inst": 43, "en": "Rai: !"}
 {"script": 110, "inst": 47, "en": "Ryusei: ...If I remember right, that guy was a member of the PTX\nTeam, the SRX Team's predecessor that you led, right,\nInstructor?"}
 {"script": 110, "inst": 49, "en": "Ingram: That's right. He was once my subordinate."}
@@ -18230,7 +18230,7 @@
 {"script": 113, "inst": 185, "en": "Masaki: (.........)"}
 {"script": 113, "inst": 186, "en": "Masaki: But because I'm so useless... you still can't show your\ntrue power..."}
 {"script": 113, "inst": 187, "en": "Masaki: (.........)"}
-{"script": 113, "inst": 188, "en": "Masaki: At this rate... I can't keep my promises to Yanlon, Wendy\nand Plecia..."}
+{"script": 113, "inst": 188, "en": "Masaki: At this rate... I can't keep my promises to Yang-Long,\nWendy and Plecia..."}
 {"script": 113, "inst": 189, "en": "Masaki: And then there's the operation to beat that Angel..."}
 {"script": 113, "inst": 190, "en": "Masaki: (.........)"}
 {"script": 113, "inst": 191, "en": "Masaki: As things stand, you and I are both only halfway there..."}
@@ -18917,7 +18917,7 @@
 {"script": 121, "inst": 47, "en": "Rai: Most likely, Ingram handed it over to the Aerogaters..."}
 {"script": 121, "inst": 52, "en": "Global: I see..."}
 {"script": 121, "inst": 54, "en": "Rai: (.........)"}
-{"script": 121, "inst": 55, "en": "Global: Then, Ensign Rydeath. For the time being, use of the R\nSeries is prohibited."}
+{"script": 121, "inst": 55, "en": "Global: Then, Ensign Raidiese. For the time being, use of the R\nSeries is prohibited."}
 {"script": 121, "inst": 57, "en": "Ryusei: W-what!?"}
 {"script": 121, "inst": 58, "en": "Global: The R Series are EOT weapons developed with Major\nIngram at the center."}
 {"script": 121, "inst": 59, "en": "Global: Since he was an Aerogater, there's no telling what tricks\nhe built into the R Series."}
@@ -20536,7 +20536,7 @@
 {"script": 133, "inst": 168, "en": "Max: Yes. Maximilian Jenius."}
 {"script": 133, "inst": 170, "en": "Ryusei: I'm Ryusei. Nice to meet ya. And that guy over there is\nmy partner, Rai."}
 {"script": 133, "inst": 172, "en": "Rai: ...Who's your partner?"}
-{"script": 133, "inst": 174, "en": "Max: Rai...? Could you be Ensign Rydeath F. Branstein?"}
+{"script": 133, "inst": 174, "en": "Max: Rai...? Could you be Ensign Raidiese F. Branstein?"}
 {"script": 133, "inst": 176, "en": "Rai: ...Yes."}
 {"script": 133, "inst": 178, "en": "Ryusei: You know this guy?"}
 {"script": 133, "inst": 180, "en": "Max: Yes. He's famous as a genius Personal Trooper pilot."}
@@ -21284,7 +21284,7 @@
 {"script": 138, "inst": 41, "en": "Rai: Most likely, Ingram handed it over to the Aerogaters..."}
 {"script": 138, "inst": 43, "en": "Global: I see..."}
 {"script": 138, "inst": 44, "en": "Rai: (.........)"}
-{"script": 138, "inst": 45, "en": "Global: Then, Ensign Rydeath. For the time being, use of the R\nSeries is prohibited."}
+{"script": 138, "inst": 45, "en": "Global: Then, Ensign Raidiese. For the time being, use of the R\nSeries is prohibited."}
 {"script": 138, "inst": 47, "en": "Ryusei: W-what!?"}
 {"script": 138, "inst": 49, "en": "Global: The R Series are EOT weapons developed with Major\nIngram at the center."}
 {"script": 138, "inst": 50, "en": "Global: Since he was an Aerogater, there's no telling what tricks\nhe built into the R Series."}
@@ -24113,7 +24113,7 @@
 {"script": 158, "inst": 311, "en": "Marbet: So that's why I never saw you at La Vie en Rose... You'd\nbeen posted here."}
 {"script": 158, "inst": 312, "en": "Milly: Yes. New machines roll out here one after another, so I\ncame to help."}
 {"script": 158, "inst": 314, "en": "Nina: (.........)"}
-{"script": 158, "inst": 315, "en": "Milly: So? How are the ZZ and the Full Vernian doing?"}
+{"script": 158, "inst": 315, "en": "Milly: So? How are the ZZ and the Full Burnern doing?"}
 {"script": 158, "inst": 317, "en": "Nina: Oh, um, fine... No particular problems..."}
 {"script": 158, "inst": 318, "en": "Milly: Good. Unit 3 is coming along nicely here, too."}
 {"script": 158, "inst": 319, "en": "Milly: If I remember right, the test pilot for Unit 3 was\nsupposed to be Ens. Kou Uraki?"}
@@ -41051,7 +41051,7 @@
 {"script": 241, "inst": 295, "en": "Shu: But... it's precisely because you gradually changed\nthe schedule of the Dead Sea Scrolls..."}
 {"script": 241, "inst": 296, "en": "Shu: ...that we were able to find another possibility like this."}
 {"script": 241, "inst": 297, "en": "Fuyutsuki: (.........)"}
-{"script": 241, "inst": 298, "en": "Fuyutsuki: Even if human instrumentality succeeded,\nif the Room of Guf were opened again..."}
+{"script": 241, "inst": 298, "en": "Fuyutsuki: Even if human instrumentality succeeded,\nif the Chamber of Guf were opened again..."}
 {"script": 241, "inst": 299, "en": "Fuyutsuki: ...there's a high chance Angels, as imperfect group\norganisms... that is, humans, would appear."}
 {"script": 241, "inst": 301, "en": "Shu: Yes... Just as the present world is the result of\nthe Protoculture's Human Instrumentality Project,\nactivated 500,000 years ago..."}
 {"script": 241, "inst": 302, "en": "Shu: In the end, history only repeats itself."}
